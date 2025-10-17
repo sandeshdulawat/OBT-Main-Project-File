@@ -1,0 +1,96 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 80vh;
+}
+
+.container {
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+}
+
+.container h1 {
+  font-size: 2.5rem;
+  color: #4c82ff;
+}
+
+.form {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+
+.form input {
+  padding: 0.5rem;
+  border-radius: 5px;
+  border: 1px solid #555;
+  background-color: #333;
+  color: white;
+}
+
+.form button {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  background-color: #4c82ff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.2s;
+}
+
+.form button:disabled {
+  background-color: #555;
+  cursor: not-allowed;
+}
+
+.form button:hover:not(:disabled) {
+  background-color: #3a6bdd;
+}
+
+.errorBox {
+  margin-top: 2rem;
+  padding: 1rem;
+  background-color: #4d2525;
+  border: 1px solid #ff5555;
+  border-radius: 5px;
+  color: #ffcccc;
+}
+
+.resultBox {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background-color: #2a3b57;
+  border: 1px solid #4c82ff;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.resultBox h2 {
+  margin-top: 0;
+  color: #f0f0f0;
+}
+
+.resultBox h2 span {
+  color: #68e090;
+  text-transform: capitalize;
+}
+
+.loader {
+  margin-top: 2rem;
+  border: 5px solid #f3f3f3;
+  border-top: 5px solid #4c82ff;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
